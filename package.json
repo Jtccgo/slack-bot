@@ -1,15 +1,19 @@
 {
-  "name": "bot",
+  "name": "slack-gaming-bot",
   "version": "1.0.0",
-  "description": "A slack bot for videogames",
-  "main": "index.js",
+  "description": "A Slack bot for gaming communities",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
   },
-  "keywords": [],
+  "keywords": ["slack", "bot", "gaming"],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "dependencies": {
     "@slack/bolt": "^5.2.1",
     "dotenv": "^18.0.10"
